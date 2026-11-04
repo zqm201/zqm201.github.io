@@ -5,7 +5,7 @@
 * Upcoming Events:
    - 11.05-11.09: [中国数学会年会](https://zgsxh2026nxsnh.nwu.edu.cn/), 西安
    - 11.15-11.20: [SC](https://sc26.supercomputing.org), Chicago, IL
-   - 11.20-11.23: [解法器快速算法及应用研讨会](https://solver-conference.cn), 深圳
+   - 11.27-11.30: [解法器快速算法及应用研讨会](https://solver-conference.cn), 深圳
    - 12.01-12.04: [ACML](https://www.acml-conf.org/), Melbourne, Australia
    - 12.06-12.11: [DD30](https://sites.google.com/unal.edu.co/dd30bogota/), Bogota, Colombia
    - 12.16-12.19: [HiPC](https://hipc.org/), Bengaluru, India
