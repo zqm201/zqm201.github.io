@@ -18,6 +18,7 @@
    - (2027) 06.01-06.05: [IPDPS](https://www.ipdps.org/), Seattle, WA
    - (2027) 06.05-06.11: [SPAA](https://spaa.acm.org/), Atlanta, GA
    - (2027) 06.14-06.18: [LSSC](https://parallel.bas.bg/Conferences/SciCom27/), Sozopol, Bulgaria
+   - (2027) 06.21-06.25: [QSim](https://qsimconference.org/), Raleigh, NC
    - (2027) 06.22-06.25: [Biennial Numerical Analysis Conference](https://numericalconference.org/), Glasgow, Scotland
    - (2027) 06.28-06.30: [PASC](https://pasc-conference.org/), Lugano, Switzerland
    - (2027) 07.12-07.14: [ICCS](https://www.iccs-meeting.org/), Krakow, Poland
@@ -26,46 +27,39 @@
    - (2027) 08.xx-08.xx: [Nordic NLA](http://nordic-nla.eu/), Gothenburg, Sweden
    - (2027) 08.30-09.03: [ECML-PKDD](https://ecmlpkdd.org/), Eindhoven, The Netherlands
    - (2027) 08.30-09.03: [ENUMATH](http://www.enumath2027.eu), Padova, Italy
+   - (2027) 09.20-09.22: [Approximate Computing in NLA](https://sites.google.com/view/approxcomputing27/), Prague, Czech Republic
 * Past Events:
    - (2024) 03.15-03.20: [ALGORITMY](https://www.math.sk/alg2024/), Bratislava, Slovakia
    - (2025) 06.08-06.13: [Householder Symposium XXII](https://householder-symposium.github.io), Ithaca, NY
    - (2025) 06.30-07.02: [MatTriad](https://mattriad2025.pmf.uns.ac.rs), Novi Sad, Serbia
-   - (2025) 07.19-07.23: [NASC](https://lsec.cc.ac.cn/~NASCNAG/NASC_pages/Conf_pages/NASC25_pages/), 西安
    - (2025) 08.04-08.07: [数值优化与数值代数国际会议](https://lsec.cc.ac.cn/~icnonla25/), 哈尔滨
    - (2025) 08.17-08.21: [中国数学会计算数学年会](https://my.31huiyi.com/site/pages/index/index?pageId=dcfa0000-b665-5ae1-afd9-08dd553be668), 长沙
-   - (2025) 08.31-09.05: [INdAM](https://events.dm.unipi.it/event/307/), Cortona, Italy
-   - (2025) 11.03-11.07: [RAIM](https://raim2025.sciencesconf.org/), Lyon, France
    - 01.07-01.09: [METT](https://homes.esat.kuleuven.be/~mettxi/), Leuven, Belgium
-   - 02.15-02.20: [Dagstuhl Seminar: Mixed Precision](https://www.dagstuhl.de/26081), Wadern, Germany
    - 03.02-03.06: [PP26](https://www.siam.org/conferences-events/siam-conferences/pp26/), Berlin, Germany
    - 04.17-04.20: [中国数学会计算机数学大会](http://www.mmrc.iss.ac.cn/cscm/cm2026/), 镇江
    - 05.18-05.22: [ILAS](https://ilas2026.math.vt.edu/), Blacksburg, VA
    - 05.27-05.29: [Preconditioning](https://icms.ac.uk/activities/workshop/precond26/), Edinburgh, UK
    - 06.01-06.04: [ESCO](https://esco2026.fel.zcu.cz/), Pilsen, Czech Republic
-   - 06.02-06.05: [OP26](https://www.siam.org/conferences-events/siam-conferences/op26/), Edinburgh, UK
-   - 06.09-06.12: [NASCA26](https://nasca26.org/), Kalamata, Greece
    - 06.15-06.18: [NMSCAA](https://parallel.bas.bg/Conferences/nmscaa26/), Sozopol, Bulgaria
    - 06.17-06.19: [ALAMA](https://congresosalcala.fgua.es/alama2026/), Huelva, Spain
    - 06.21-06.26: [Colorado](https://coloradoconference.github.io/), Boulder, CO
    - 06.21-06.27: [NUMTA](https://www.numta.org), Calabria, Italy
+   - 06.28-07.01: [ARITH](https://www.arithsymposium.org/), Fulda, Germany
    - 06.29-07.03: [SciCADE](https://www.scicade.org/), Edinburgh, UK
    - 06.29-07.03: [Saint-Girons V](https://saintgironsconference.eu/), Saint-Girons, France
    - 07.08-07.18: [FoCM](https://focm2026.univie.ac.at/), Vienna, Austria
    - 07.13-07.16: [HPDC](https://hpdc.sci.utah.edu/), Cleveland, OH
    - 07.17-07.19: [大数据与人工智能科学大会](http://bdai2026.icrp.xjtu.edu.cn/), 厦门
-   - 08.02-08.05: [CQCC](https://ccf.org.cn/CQCC2026), 深圳
-   - 08.10-08.14: [QSim](https://qsimconference.org/), Amsterdam, The Netherlands
+   - 08.02-08.05: [CCF量子计算大会](https://ccf.org.cn/CQCC2026), 深圳
    - 08.18-08.21: [ISNN](https://conference.cs.cityu.edu.hk/isnn/), 汉中
    - 08.19-08.22: [京津冀+计算数学学术交流会](https://math.pku.edu.cn/bjscm/tzgg/6ad1431b2afa4530a8d94ef7a0599a44.htm), 哈尔滨
    - 08.23-08.27: [EASIAM](https://easiam26.github.io/), Jeju Island, South Korea
    - 08.24-08.28: [AQIS](https://aqis-conf.org/), Daejeon, South Korea
    - 08.27-08.29: [ECT](https://www.civil-comp.info/2026/ect/), Budapest, Hungary
    - 08.30-09.02: [PPAM](https://ppam.edu.pl/), Poznan, Poland
-   - 08.31-09.02: [Approximate Computing in N(M)LA](https://indico3.mpi-magdeburg.mpg.de/event/59/), Magdeburg, Germany
    - 08.31-09.04: [NMA26](https://nma26.iict.bas.bg/), Borovets, Bulgaria
    - 08.31-09.04: [TQC](https://tqc-conference.org/), Sherbrooke, Canada
    - 09.03-09.04: [GAMM ANLA](https://indico3.mpi-magdeburg.mpg.de/event/58/), Magdeburg, Germany
-   - 09.07-09.08: [Block Krylov](https://workshop.math.cas.cz/BlockKrylov/), Prague, Czech Republic
    - 09.14-09.18: [YAMC](https://sites.google.com/view/yamc/), Turin, Italy
    - 09.21-09.25: [ApplMath](https://applmath.math.pmf.unizg.hr/), Dubrovnik, Croatia
    - 09.21-09.24: [AIS](https://ais2026.icas.events/), Grosseto, Italy
