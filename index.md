@@ -27,6 +27,7 @@
    - (2027) 08.30-09.03: [ECML-PKDD](https://ecmlpkdd.org/), Eindhoven, The Netherlands
    - (2027) 08.30-09.03: [ENUMATH](http://www.enumath2027.eu), Padova, Italy
    - (2027) 09.13-09.17: [YAMC](https://sites.google.com/view/yamc/), Bari, Italy
+   - (2027) 09.13-09.17: [ICPP](https://icpp2027.github.io/), Sapporo, Japan
    - (2027) 09.20-09.22: [Approximate Computing in NLA](https://sites.google.com/view/approxcomputing27/), Prague, Czech Republic
    - (2027) 10.xx-10.xx: [CCF全国高性能计算学术年会](https://ccf.org.cn/hpcchina2027), 上海
    - (2027) 11.14-11.19: [SC](https://sc27.supercomputing.org), Denver, CO
