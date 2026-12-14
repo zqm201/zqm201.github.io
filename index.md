@@ -3,7 +3,6 @@
    - Quantum Computing: [npjQI](https://www.nature.com/npjqi/), [PRA](https://journals.aps.org/pra/), [Quantum](https://quantum-journal.org/), [QMI](https://link.springer.com/journal/42484), [QST](https://iopscience.iop.org/journal/2058-9565), [TQC](https://dl.acm.org/journal/TQC), [TQE](https://tqe.ieee.org/)
 * Societies: [CSIAM](http://csiam.org.cn), [ILAS](https://ilasic.org), [SIAM](https://www.siam.org)
 * Upcoming Events:
-   - 12.16-12.19: [HiPC](https://hipc.org/), Bengaluru, India
    - (2027) 02.20-02.26: [QIP](https://qip2027.org/), Singapore
    - (2027) 02.22-02.26: [SIAM CSE](https://www.siam.org/conferences-events/siam-conferences/cse27/), Pittsburgh, PA
    - (2027) 03.08-03.12: [GAMM](https://jahrestagung.gamm.org/), Ulm, Germany
@@ -31,6 +30,7 @@
    - (2027) 09.20-09.22: [Approximate Computing in NLA](https://sites.google.com/view/approxcomputing27/), Prague, Czech Republic
    - (2027) 10.xx-10.xx: [CCF全国高性能计算学术年会](https://ccf.org.cn/hpcchina2027), 上海
    - (2027) 11.14-11.19: [SC](https://sc27.supercomputing.org), Denver, CO
+   - (2028) 06.07-06.09: [Preconditioning](https://icms.ac.uk/activities/workshop/precond26/), Padova, Italy
 * Past Events:
    - (2024) 03.15-03.20: [ALGORITMY](https://www.math.sk/alg2024/), Bratislava, Slovakia
    - (2025) 06.08-06.13: [Householder Symposium XXII](https://householder-symposium.github.io), Ithaca, NY
@@ -41,7 +41,6 @@
    - 03.02-03.06: [PP26](https://www.siam.org/conferences-events/siam-conferences/pp26/), Berlin, Germany
    - 04.17-04.20: [中国数学会计算机数学大会](http://www.mmrc.iss.ac.cn/cscm/cm2026/), 镇江
    - 05.18-05.22: [ILAS](https://ilas2026.math.vt.edu/), Blacksburg, VA
-   - 05.27-05.29: [Preconditioning](https://icms.ac.uk/activities/workshop/precond26/), Edinburgh, UK
    - 06.01-06.04: [ESCO](https://esco2026.fel.zcu.cz/), Pilsen, Czech Republic
    - 06.15-06.18: [NMSCAA](https://parallel.bas.bg/Conferences/nmscaa26/), Sozopol, Bulgaria
    - 06.17-06.19: [ALAMA](https://congresosalcala.fgua.es/alama2026/), Huelva, Spain
@@ -71,4 +70,5 @@
    - 11.05-11.09: [中国数学会年会](https://zgsxh2026nxsnh.nwu.edu.cn/), 西安
    - 12.01-12.04: [ACML](https://www.acml-conf.org/), Melbourne, Australia
    - 12.06-12.11: [DD30](https://sites.google.com/unal.edu.co/dd30bogota/), Bogota, Colombia
+   - 12.16-12.19: [HiPC](https://hipc.org/), Bengaluru, India
 * Misc: [beamer-theme](https://hartwork.org/beamer-theme-matrix/), [Cleve's Corner](https://blogs.mathworks.com/cleve/), [CS146S](https://themodernsoftware.dev/), [CUDA](https://docs.nvidia.com/cuda/), [D2L](http://d2l.ai), [HQI](https://www.hqi.fr/en/), [ICMSEC](https://www.cc.ac.cn/), [IDRIS](http://www.idris.fr/formations/supports_de_cours.html), [PBDL](https://physicsbaseddeeplearning.org/), [PhD simulator](https://research.wmz.ninja/projects/phd/index.html), [Qubit Game](https://quantumai.google/education/thequbitgame), [Read the Docs](https://about.readthedocs.com/), [SIAM history](http://history.siam.org), [Sparsitute](https://sparsitute.lbl.gov/), [SuiteSparse](https://sparse.tamu.edu), [vimsheet](https://vimsheet.com), [What Is](https://nhigham.com/index-of-what-is-articles/), [xkcd](https://xkcd.com)
