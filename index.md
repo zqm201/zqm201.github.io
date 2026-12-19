@@ -23,6 +23,7 @@
    - (2027) 08.xx-08.xx: [解法器快速算法及应用研讨会](https://solver-conference.cn), 克拉玛依
    - (2027) 08.xx-08.xx: [Nordic NLA](http://nordic-nla.eu/), Gothenburg, Sweden
    - (2027) 08.23-08.27: [Euro-Par](https://2027.euro-par.org/), Groningen, The Netherlands
+   - (2027) 08.28-09.03: [TQC](https://tqc-conference.org/), Grenoble, France
    - (2027) 08.30-09.03: [ECML-PKDD](https://ecmlpkdd.org/), Eindhoven, The Netherlands
    - (2027) 08.30-09.03: [ENUMATH](http://www.enumath2027.eu), Padova, Italy
    - (2027) 09.13-09.17: [YAMC](https://sites.google.com/view/yamc/), Bari, Italy
@@ -58,7 +59,6 @@
    - 08.27-08.29: [ECT](https://www.civil-comp.info/2026/ect/), Budapest, Hungary
    - 08.30-09.02: [PPAM](https://ppam.edu.pl/), Poznan, Poland
    - 08.31-09.04: [NMA26](https://nma26.iict.bas.bg/), Borovets, Bulgaria
-   - 08.31-09.04: [TQC](https://tqc-conference.org/), Sherbrooke, Canada
    - 09.03-09.04: [GAMM ANLA](https://indico3.mpi-magdeburg.mpg.de/event/58/), Magdeburg, Germany
    - 09.21-09.25: [ApplMath](https://applmath.math.pmf.unizg.hr/), Dubrovnik, Croatia
    - 09.21-09.24: [AIS](https://ais2026.icas.events/), Grosseto, Italy
