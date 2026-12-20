@@ -21,7 +21,7 @@
    - (2027) 07.12-07.16: [ICIAM](https://iciam2027.org), The Hague, The Netherlands
    - (2027) 07.19-07.23: [IMACS](https://www.imacs2027.eu/), Seville, Spain
    - (2027) 08.xx-08.xx: [解法器快速算法及应用研讨会](https://solver-conference.cn), 克拉玛依
-   - (2027) 08.xx-08.xx: [Nordic NLA](http://nordic-nla.eu/), Gothenburg, Sweden
+   - (2027) 08.16-08.17: [Nordic NLA](http://nordic-nla.eu/), Gothenburg, Sweden
    - (2027) 08.23-08.27: [Euro-Par](https://2027.euro-par.org/), Groningen, The Netherlands
    - (2027) 08.28-09.03: [TQC](https://tqc-conference.org/), Grenoble, France
    - (2027) 08.30-09.03: [ECML-PKDD](https://ecmlpkdd.org/), Eindhoven, The Netherlands
